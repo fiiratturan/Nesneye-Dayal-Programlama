@@ -1,0 +1,14 @@
+C:\Users\firat\Desktop\SAÜ\NDP\Soru1\Firat_Turan_B201210308_Soru_1\bin\Debug\Firat_Turan_B201210308_Soru_1.exe.config
+C:\Users\firat\Desktop\SAÜ\NDP\Soru1\Firat_Turan_B201210308_Soru_1\bin\Debug\Firat_Turan_B201210308_Soru_1.exe
+C:\Users\firat\Desktop\SAÜ\NDP\Soru1\Firat_Turan_B201210308_Soru_1\bin\Debug\Firat_Turan_B201210308_Soru_1.pdb
+C:\Users\firat\Desktop\SAÜ\NDP\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.csprojAssemblyReference.cache
+C:\Users\firat\Desktop\SAÜ\NDP\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.csproj.CoreCompileInputs.cache
+C:\Users\firat\Desktop\SAÜ\NDP\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.exe
+C:\Users\firat\Desktop\SAÜ\NDP\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.pdb
+C:\Users\firat\Desktop\SAÜ\NDP\Firat_Turan_B201210308\Soru1\Firat_Turan_B201210308_Soru_1\bin\Debug\Firat_Turan_B201210308_Soru_1.exe.config
+C:\Users\firat\Desktop\SAÜ\NDP\Firat_Turan_B201210308\Soru1\Firat_Turan_B201210308_Soru_1\bin\Debug\Firat_Turan_B201210308_Soru_1.exe
+C:\Users\firat\Desktop\SAÜ\NDP\Firat_Turan_B201210308\Soru1\Firat_Turan_B201210308_Soru_1\bin\Debug\Firat_Turan_B201210308_Soru_1.pdb
+C:\Users\firat\Desktop\SAÜ\NDP\Firat_Turan_B201210308\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.csprojAssemblyReference.cache
+C:\Users\firat\Desktop\SAÜ\NDP\Firat_Turan_B201210308\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.csproj.CoreCompileInputs.cache
+C:\Users\firat\Desktop\SAÜ\NDP\Firat_Turan_B201210308\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.exe
+C:\Users\firat\Desktop\SAÜ\NDP\Firat_Turan_B201210308\Soru1\Firat_Turan_B201210308_Soru_1\obj\Debug\Firat_Turan_B201210308_Soru_1.pdb
