@@ -16,7 +16,7 @@ using System.Threading.Tasks;
 **              DERSİN ALINDIĞI GRUP...:1. Öğretim B Grubu
 ****************************************************************************/
 
-namespace Firat_Turan_B201210308_Soru_2
+namespace MetinArama
 {
     class Program
     {

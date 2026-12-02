@@ -18,7 +18,7 @@ using System.Threading.Tasks;
 ****************************************************************************/
 
 
-namespace Firat_Turan_B201210308_Soru_1
+namespace KaleYerlestirme
 {
     public class ChessBoard//ChessBoard adında bir class oluşturduk.
     {
